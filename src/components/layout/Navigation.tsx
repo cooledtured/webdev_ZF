@@ -27,6 +27,11 @@ export default function Navigation() {
     { name: 'Home', href: resolvePath('/') },
     { name: 'Podcasts', href: resolvePath('/podcasts') },
     { name: 'Posts', href: resolvePath('/posts') },
+    {
+      name: 'CCRecommendations',
+      href: 'https://ccrecommendations.netlify.app/',
+      external: true,
+    },
     { name: 'Contact', href: resolvePath('/contact') },
   ];
 
@@ -58,6 +63,8 @@ export default function Navigation() {
                 <motion.a
                   key={link.name}
                   href={link.href}
+                  target={link.external ? '_blank' : undefined}
+                  rel={link.external ? 'noopener noreferrer' : undefined}
                   whileHover={{ y: -2 }}
                   className="text-xs uppercase tracking-wider text-white/70 hover:text-white transition-colors border-b-2 border-transparent hover:border-[#FF1177] pb-1"
                 >
@@ -79,8 +86,8 @@ export default function Navigation() {
                     aria-label="Search posts"
                     className="bg-white/5 border border-white/10 rounded-lg px-3 py-1.5 text-xs text-white placeholder-white/30 focus:outline-none focus:ring-1 focus:ring-[#FF1177] transition-all w-40 opacity-100"
                   />
-                  <button 
-                    type="submit" 
+                  <button
+                    type="submit"
                     aria-label="Submit search or focus search input"
                     className="absolute right-2 top-1/2 -translate-y-1/2 p-1 hover:text-[#FF1177] transition-colors cursor-pointer"
                   >
@@ -121,19 +128,22 @@ export default function Navigation() {
                 aria-label="Search posts"
                 className="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-2 text-sm text-white placeholder-white/30 focus:outline-none focus:ring-1 focus:ring-[#FF1177]"
               />
-              <button 
-                type="submit" 
+              <button
+                type="submit"
                 aria-label="Submit search"
                 className="absolute right-3 top-1/2 -translate-y-1/2 p-1 text-white/50 hover:text-white cursor-pointer"
               >
                 <Search size={18} />
               </button>
             </form>
+
             <nav aria-label="Mobile Navigation" className="space-y-3">
               {navLinks.map((link) => (
                 <a
                   key={link.name}
                   href={link.href}
+                  target={link.external ? '_blank' : undefined}
+                  rel={link.external ? 'noopener noreferrer' : undefined}
                   className="block text-sm uppercase tracking-wider text-white/70 hover:text-white hover:pl-2 transition-all"
                   onClick={() => setIsOpen(false)}
                 >
