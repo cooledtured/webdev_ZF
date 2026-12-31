@@ -1,0 +1,253 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const audienceCountries = [
+  "Philippines",
+  "USA",
+  "India",
+  "Indonesia",
+  "Canada",
+  "Malaysia",
+  "Brazil",
+  "Great Britain",
+  "Singapore",
+  "Thailand",
+];
+
+const chartRankings = [
+  { country: "Kenya", ranking: "#7" },
+  { country: "Cambodia", ranking: "#8" },
+  { country: "Philippines", ranking: "#48" },
+];
+---
+
+<BaseLayout
+  title="Statistics — ZEALED FUJOSHI"
+  description="Zealed Fujoshi audience statistics, podcast reach, listener ratings, and international chart rankings."
+>
+  <main class="min-h-screen bg-surface text-porcelain pt-28 pb-20">
+
+    <!-- Page Header -->
+    <section class="mb-20 px-4 reveal-up">
+      <div class="max-w-7xl mx-auto text-center space-y-4">
+        <p class="text-xs font-mono uppercase tracking-widest text-razzmatazz">
+          [ PODCAST STATISTICS ]
+        </p>
+
+        <h1 class="text-5xl md:text-6xl font-black uppercase tracking-tight">
+          ZEALED FUJOSHI
+        </h1>
+
+        <p class="text-lg text-porcelain/75 max-w-2xl mx-auto">
+          Audience, reach, and podcast performance.
+        </p>
+      </div>
+    </section>
+
+    <!-- Key Statistics -->
+    <section class="relative py-20 bg-surface border-b border-white/5 reveal-up">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-12 text-center">
+          <h2 class="text-4xl md:text-5xl font-black uppercase">
+            AT A GLANCE
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="rounded-2xl card-glass p-8 text-center group">
+            <p class="text-xs font-mono uppercase tracking-widest text-porcelain/50">
+              ESTABLISHED
+            </p>
+
+            <p class="text-5xl md:text-6xl font-black text-razzmatazz mt-5">
+              2021
+            </p>
+
+            <p class="text-sm text-porcelain/60 mt-4">
+              5 years
+            </p>
+          </div>
+
+          <div class="rounded-2xl card-glass p-8 text-center group">
+            <p class="text-xs font-mono uppercase tracking-widest text-porcelain/50">
+              MONTHLY LISTENERS
+            </p>
+
+            <p class="text-5xl md:text-6xl font-black text-razzmatazz mt-5">
+              10,000+
+            </p>
+
+            <p class="text-sm text-porcelain/60 mt-4">
+              Podcast listeners per month
+            </p>
+          </div>
+
+          <div class="rounded-2xl card-glass p-8 text-center group">
+            <p class="text-xs font-mono uppercase tracking-widest text-porcelain/50">
+              AVERAGE EPISODE LENGTH
+            </p>
+
+            <p class="text-5xl md:text-6xl font-black text-razzmatazz mt-5">
+              2–5
+            </p>
+
+            <p class="text-sm text-porcelain/60 mt-4">
+              Minutes per episode
+            </p>
+          </div>
+
+          <div class="rounded-2xl card-glass p-8 text-center group">
+            <p class="text-xs font-mono uppercase tracking-widest text-porcelain/50">
+              PUBLISHING
+            </p>
+
+            <p class="text-4xl md:text-5xl font-black text-razzmatazz mt-5">
+              WEEKLY
+            </p>
+
+            <p class="text-sm text-porcelain/60 mt-4">
+              Publishing frequency
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Global Audience -->
+    <section class="relative py-20 bg-surface border-b border-white/5 reveal-up">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-12 text-center">
+          <p class="text-xs font-mono uppercase tracking-widest text-razzmatazz mb-3">
+            [ INTERNATIONAL AUDIENCE ]
+          </p>
+
+          <h2 class="text-4xl md:text-5xl font-black uppercase">
+            TOP LISTENING COUNTRIES
+          </h2>
+
+          <p class="text-porcelain/60 mt-3 max-w-2xl mx-auto">
+            Countries with the largest representation in the podcast audience.
+          </p>
+        </div>
+
+        <div class="max-w-4xl mx-auto rounded-2xl card-glass p-6 md:p-10">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-12">
+            {audienceCountries.map((country, index) => (
+              <div class="flex items-center gap-5 py-4 border-b border-white/10">
+                <span class="text-lg font-mono font-bold text-razzmatazz/70 w-8">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+
+                <h3 class="text-base md:text-lg font-semibold uppercase">
+                  {country}
+                </h3>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Apple Podcast Rankings -->
+    <section class="relative py-20 bg-surface border-b border-white/5 reveal-up">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-12 text-center">
+          <p class="text-xs font-mono uppercase tracking-widest text-razzmatazz mb-3">
+            [ APPLE PODCASTS ]
+          </p>
+
+          <h2 class="text-4xl md:text-5xl font-black uppercase">
+            INTERNATIONAL CHART RANKINGS
+          </h2>
+
+          <p class="text-porcelain/60 mt-3">
+            Animation and Manga category.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+          {chartRankings.map((item) => (
+            <div class="rounded-2xl card-glass p-8 text-center group">
+              <p class="text-xs font-mono uppercase tracking-widest text-porcelain/50">
+                {item.country}
+              </p>
+
+              <p class="text-6xl md:text-7xl font-black text-razzmatazz mt-5">
+                {item.ranking}
+              </p>
+
+              <p class="text-sm text-porcelain/60 mt-4">
+                Animation & Manga
+              </p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- Podcast Ratings -->
+    <section class="relative py-20 bg-surface reveal-up">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-12 text-center">
+          <p class="text-xs font-mono uppercase tracking-widest text-razzmatazz mb-3">
+            [ LISTENER RATINGS ]
+          </p>
+
+          <h2 class="text-4xl md:text-5xl font-black uppercase">
+            PODCAST RATINGS
+          </h2>
+
+          <p class="text-porcelain/60 mt-3">
+            Ratings reported on each platform.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-3xl mx-auto">
+          <div class="rounded-2xl card-glass p-8 text-center group">
+            <h3 class="text-xl font-black uppercase">
+              APPLE PODCASTS
+            </h3>
+
+            <p class="text-4xl tracking-widest text-razzmatazz mt-6">
+              ★★★★★
+            </p>
+
+            <p class="text-xs font-mono uppercase tracking-widest text-porcelain/50 mt-4">
+              5-Star Rating
+            </p>
+          </div>
+
+          <div class="rounded-2xl card-glass p-8 text-center group">
+            <h3 class="text-xl font-black uppercase">
+              SPOTIFY
+            </h3>
+
+            <p class="text-4xl tracking-widest text-razzmatazz mt-6">
+              ★★★★★
+            </p>
+
+            <p class="text-xs font-mono uppercase tracking-widest text-porcelain/50 mt-4">
+              5-Star Rating
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Audience Data Requests -->
+    <section class="relative pt-12 border-t border-white/5 reveal-up">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <p class="text-sm text-porcelain/60">
+          For additional analytics or audience data, please
+          <a
+            href="/contact"
+            class="text-razzmatazz hover:underline font-semibold"
+          >
+            submit a request through our contact form.
+          </a>
+        </p>
+      </div>
+    </section>
+
+  </main>
+</BaseLayout>

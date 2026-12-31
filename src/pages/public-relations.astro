@@ -1,0 +1,397 @@
+
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { Image } from "astro:assets";
+
+import acenLogo from "../assets/events/acen-horz-logo-retina.webp";
+import amkeLogo from "../assets/events/AMKE_26_Logo_Primary_center.webp";
+import c2e2Logo from "../assets/events/c2e2-logo-250px.webp";
+import animeMagicLogo from "../assets/events/weblogo3.webp";
+
+const approvedPress = [
+  { name: "Anime Central", image: "acen" },
+  { name: "Anime Milwaukee", image: "amke" },
+  { name: "Anime Magic", image: "anime-magic" },
+  { name: "Bandai", image: null },
+];
+
+const sponsors = ["Cooledtured", "Limitless"];
+
+const equipment = [
+  "Canon EOS Rebel T4i",
+  "Canon EF-S 18-55mm f/3.5-5.6 IS II",
+  "Hollyland LARK M2S",
+  "DJI Osmo Pocket 3",
+];
+
+const staff = [
+  { name: "CeeCee", role: "Host" },
+  { name: "Jason", role: "Operations" },
+  { name: "Additional Crew", role: "Depending on availability" },
+];
+
+const portfolio = [
+  {
+    title: "Anime Magic",
+    type: "Convention Coverage",
+    embed:
+      "https://www.youtube-nocookie.com/embed/videoseries?list=PL-GarbwiJz_4YG0E27UHvirxMisAUOe1r",
+  },
+  {
+    title: "Anime Central",
+    type: "Convention Coverage",
+    embed:
+      "https://www.youtube-nocookie.com/embed/videoseries?list=PL-GarbwiJz_79wdi_P2sQYc3Vp3DlwaaI",
+  },
+  {
+    title: "Anime Milwaukee",
+    type: "Video Feature",
+    embed: "https://www.youtube-nocookie.com/embed/NULxMnRLEVA",
+  },
+];
+---
+
+<BaseLayout
+  title="Public Relations — ZEALED FUJOSHI"
+  description="Press information, media platforms, convention coverage, partnerships, and media resources for Zealed Fujoshi."
+>
+  <main class="min-h-screen bg-surface text-porcelain pt-28 pb-20">
+
+    <!-- Page Header -->
+    <section class="mb-20 px-4 reveal-up">
+      <div class="max-w-7xl mx-auto text-center space-y-4">
+        <p class="text-xs font-mono uppercase tracking-widest text-razzmatazz">
+          [ PRESS & MEDIA ]
+        </p>
+
+        <h1 class="text-5xl md:text-6xl font-black uppercase tracking-tight">
+          PUBLIC <span class="text-razzmatazz">RELATIONS</span>
+        </h1>
+
+        <p class="text-lg text-porcelain/75 max-w-2xl mx-auto">
+          Press information, convention coverage, partnerships, and media
+          resources for Zealed Fujoshi.
+        </p>
+      </div>
+    </section>
+
+    <!-- Media Platforms -->
+    <section class="relative py-20 bg-surface border-b border-white/5 reveal-up">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-12 text-center">
+          <h2 class="text-4xl md:text-5xl font-black uppercase">
+            MEDIA PLATFORMS
+          </h2>
+
+          <p class="text-porcelain/60 mt-2">
+            An independent media outlet publishing across its website and
+            podcast platforms.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+          <div class="min-h-40 rounded-2xl card-glass flex flex-col items-center justify-center text-center p-8 group">
+            <h3 class="text-xl md:text-2xl font-black uppercase group-hover:text-razzmatazz transition-colors">
+              INDEPENDENT WEBSITE
+            </h3>
+
+            <a
+              href="https://zealedfujoshi.xyz/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-xs font-mono text-razzmatazz hover:underline flex items-center gap-1 mt-5"
+            >
+              <span>VISIT WEBSITE</span>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="12"
+                height="12"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="min-h-40 rounded-2xl card-glass flex flex-col items-center justify-center text-center p-8 group">
+            <h3 class="text-xl md:text-2xl font-black uppercase group-hover:text-razzmatazz transition-colors">
+              APPLE PODCASTS
+            </h3>
+
+            <a
+              href="https://podcasts.apple.com/us/podcast/zealed-fujoshi-a-yaoi-boys-love-bl-podcast/id1530688864"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-xs font-mono text-razzmatazz hover:underline flex items-center gap-1 mt-5"
+            >
+              <span>LISTEN NOW</span>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="12"
+                height="12"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="min-h-40 rounded-2xl card-glass flex flex-col items-center justify-center text-center p-8 group">
+            <h3 class="text-xl md:text-2xl font-black uppercase group-hover:text-razzmatazz transition-colors">
+              SPOTIFY
+            </h3>
+
+            <a
+              href="https://open.spotify.com/show/61re9eciOLavgZ9wPkBLOr"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-xs font-mono text-razzmatazz hover:underline flex items-center gap-1 mt-5"
+            >
+              <span>LISTEN NOW</span>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="12"
+                height="12"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Convention Coverage -->
+    <section class="relative py-20 bg-surface border-b border-white/5 reveal-up">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-12 text-center">
+          <h2 class="text-4xl md:text-5xl font-black uppercase">
+            ON THE GROUND
+          </h2>
+
+          <p class="text-porcelain/60 mt-2">
+            Events covered by Zealed Fujoshi.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+          <div class="aspect-video relative rounded-2xl overflow-hidden card-glass group flex items-center justify-center">
+            <Image
+              src={c2e2Logo}
+              alt="C2E2"
+              class="w-full h-full object-contain p-8 group-hover:scale-105 transition-all duration-500"
+            />
+          </div>
+
+          <div class="aspect-video relative rounded-2xl overflow-hidden card-glass group flex flex-col items-center justify-center text-center p-8">
+            <h3 class="text-3xl md:text-4xl font-black uppercase group-hover:text-razzmatazz transition-colors">
+              ANIME EXPO
+            </h3>
+
+            <p class="text-xs font-mono uppercase tracking-widest text-porcelain/50 mt-4">
+              Convention Coverage
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Approved Press -->
+    <section class="relative py-20 bg-surface border-b border-white/5 reveal-up">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-12 text-center">
+          <h2 class="text-4xl md:text-5xl font-black uppercase">
+            PRESS ACCESS
+          </h2>
+
+          <p class="text-porcelain/60 mt-2">
+            Events and organizations where press access has been approved.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
+          {approvedPress.map((item) => (
+            <div class="aspect-video relative rounded-2xl overflow-hidden card-glass group flex items-center justify-center p-6">
+              {item.image === "acen" && (
+                <Image
+                  src={acenLogo}
+                  alt="Anime Central"
+                  class="w-full h-full object-contain p-2 group-hover:scale-105 transition-all duration-500"
+                  style="filter: brightness(3.5);"
+                />
+              )}
+
+              {item.image === "amke" && (
+                <Image
+                  src={amkeLogo}
+                  alt="Anime Milwaukee"
+                  class="w-full h-full object-contain p-2 group-hover:scale-105 transition-all duration-500"
+                />
+              )}
+
+              {item.image === "anime-magic" && (
+                <Image
+                  src={animeMagicLogo}
+                  alt="Anime Magic"
+                  class="w-full h-full object-contain p-2 group-hover:scale-105 transition-all duration-500"
+                />
+              )}
+
+              {!item.image && (
+                <h3 class="text-2xl md:text-3xl font-black uppercase text-center group-hover:text-razzmatazz transition-colors">
+                  {item.name}
+                </h3>
+              )}
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- Sponsors -->
+    <section class="relative py-20 bg-surface border-b border-white/5 reveal-up">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-12 text-center">
+          <h2 class="text-4xl md:text-5xl font-black uppercase">
+            PARTNERS & SPONSORS
+          </h2>
+
+          <p class="text-porcelain/60 mt-2">
+            Organizations supporting Zealed Fujoshi.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-3xl mx-auto">
+          {sponsors.map((name) => (
+            <div class="min-h-36 rounded-2xl card-glass flex items-center justify-center text-center p-6 group">
+              <h3 class="text-xl md:text-2xl font-bold uppercase group-hover:text-razzmatazz transition-colors">
+                {name}
+              </h3>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- Production Equipment -->
+    <section class="relative py-20 bg-surface border-b border-white/5 reveal-up">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-12 text-center">
+          <h2 class="text-4xl md:text-5xl font-black uppercase">
+            BEHIND THE SCENES
+          </h2>
+
+          <p class="text-porcelain/60 mt-2">
+            Production equipment used for our media coverage.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          {equipment.map((item, index) => (
+            <div class="rounded-2xl card-glass flex items-center gap-5 p-6 group">
+              <span class="text-2xl font-black text-razzmatazz/70 font-mono">
+                0{index + 1}
+              </span>
+
+              <h3 class="text-base md:text-lg font-semibold uppercase group-hover:text-razzmatazz transition-colors">
+                {item}
+              </h3>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- Team -->
+    <section class="relative py-20 bg-surface border-b border-white/5 reveal-up">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-12 text-center">
+          <h2 class="text-4xl md:text-5xl font-black uppercase">
+            THE TEAM
+          </h2>
+
+          <p class="text-porcelain/60 mt-2">
+            The people behind Zealed Fujoshi's media coverage.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+          {staff.map((member) => (
+            <div class="rounded-2xl card-glass text-center p-8 group">
+              <h3 class="text-xl md:text-2xl font-black uppercase group-hover:text-razzmatazz transition-colors">
+                {member.name}
+              </h3>
+
+              <p class="text-xs font-mono uppercase tracking-widest text-razzmatazz mt-3">
+                {member.role}
+              </p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- Media Portfolio -->
+    <section class="relative py-20 bg-surface reveal-up">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-12 text-center">
+          <h2 class="text-4xl md:text-5xl font-black uppercase">
+            MEDIA PORTFOLIO
+          </h2>
+
+          <p class="text-porcelain/60 mt-2">
+            Selected convention coverage and video features.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {portfolio.map((item) => (
+            <div class="rounded-2xl card-glass group p-4">
+              <div class="mb-4">
+                <span class="text-xs font-mono uppercase tracking-widest text-razzmatazz">
+                  [ {item.type} ]
+                </span>
+
+                <h3 class="text-xl font-bold uppercase mt-3 group-hover:text-razzmatazz transition-colors">
+                  {item.title}
+                </h3>
+              </div>
+
+              <div class="relative w-full aspect-video overflow-hidden rounded-xl border border-white/10 bg-black/30">
+                <iframe
+                  src={item.embed}
+                  title={`${item.title} video coverage`}
+                  class="absolute inset-0 w-full h-full"
+                  loading="lazy"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+  </main>
+</BaseLayout>
